@@ -15,12 +15,12 @@ devices:
       tx_char_uuid: "2AF1"
       rx_char_uuid: "2AF0"
       tx_delay: 50ms
-      init_commands: ["ATSP6"]
+      init_commands: ["ATSP6", "ATAL", "ATAT1", "ATST64", "ATFCSD300000"]
     sensors:
       - key: battery
         mode: "22"
         pid: "0101"
-        pre_commands: ["ATSH7E4", "ATST96", "ATFCSH7E4", "ATFCSD300000", "ATFCSM0"]
+        pre_commands: ["ATSH7E4", "ATFCSH7E4", "ATFCSM1"]
         decode: { offset: 4, length: 1, type: uint8, scale: 0.5 }
         unit: "%"
         device_class: battery
@@ -31,7 +31,7 @@ devices:
       - key: odometer
         mode: "22"
         pid: "B002"
-        pre_commands: ["ATSH7C6", "ATFCSH7C6"]
+        pre_commands: ["ATSH7C6", "ATFCSH7C6", "ATFCSM1"]
         formula: "g*65536+h*256+i"
         unit: "km"
         device_class: distance
@@ -42,7 +42,7 @@ devices:
       - key: cluster_voltage
         mode: "22"
         pid: "B002"
-        pre_commands: ["ATSH7C6", "ATFCSH7C6"]
+        pre_commands: ["ATSH7C6", "ATFCSH7C6", "ATFCSM1"]
         formula: "f*0.078125"
         unit: "V"
         device_class: voltage
