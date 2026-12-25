@@ -17,8 +17,7 @@ devices:
       tx_delay: 50ms
       init_commands: ["ATSP6"]
     sensors:
-      - key: soc
-        name: "Battery"
+      - key: battery
         mode: "22"
         pid: "0101"
         pre_commands: ["ATSH7E4"]
