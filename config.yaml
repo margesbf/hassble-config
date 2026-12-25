@@ -14,7 +14,7 @@ devices:
       service_uuid: "18F0"
       tx_char_uuid: "2AF1"
       rx_char_uuid: "2AF0"
-      tx_delay: 50ms
+      tx_delay: 150ms
       init_commands: ["ATSP6", "ATAL", "ATAT1", "ATST64", "ATFCSD300000"]
     sensors:
       - key: battery
