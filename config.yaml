@@ -20,7 +20,7 @@ devices:
       - key: battery
         mode: "22"
         pid: "0101"
-        pre_commands: ["ATSH7E4", "ATCRA7EC"]
+        pre_commands: ["ATSH7E4", "ATST96", "ATFCSH7E4", "ATFCSD300000", "ATFCSM0"]
         decode: { offset: 4, length: 1, type: uint8, scale: 0.5 }
         unit: "%"
         device_class: battery
@@ -31,7 +31,7 @@ devices:
       - key: odometer
         mode: "22"
         pid: "B002"
-        pre_commands: ["ATSH7C6", "ATCRA7CE"]
+        pre_commands: ["ATSH7C6", "ATFCSH7C6"]
         formula: "g*65536+h*256+i"
         unit: "km"
         device_class: distance
@@ -42,7 +42,7 @@ devices:
       - key: cluster_voltage
         mode: "22"
         pid: "B002"
-        pre_commands: ["ATSH7C6", "ATCRA7CE"]
+        pre_commands: ["ATSH7C6", "ATFCSH7C6"]
         formula: "f*0.078125"
         unit: "V"
         device_class: voltage
