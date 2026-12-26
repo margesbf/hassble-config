@@ -151,3 +151,14 @@ devices:
         accuracy_decimals: 0
         icon: mdi:speedometer
         update_interval: 5s
+      - key: battery_display
+        mode: "22"
+        pid: "0105"
+        pre_commands: ["ATSH7E4", "ATFCSH7E4", "ATFCSM1"]
+        decode: { offset: 31, length: 1, type: uint8, scale: 0.5 }
+        unit: "%"
+        device_class: battery
+        state_class: measurement
+        accuracy_decimals: 1
+        icon: mdi:battery-heart-variant
+        update_interval: 30s
