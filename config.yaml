@@ -38,7 +38,7 @@ devices:
       - key: speed
         mode: "22"
         pid: "0101"
-        decode: { offset: 53, length: 2, type: int16, scale: 0.003521 }
+        decode: { offset: 53, length: 2, type: int16, scale: 0.014084 }
         unit: "km/h"
         device_class: speed
         state_class: measurement
