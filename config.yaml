@@ -217,3 +217,10 @@ devices:
         decode: { offset: 24, length: 1, type: uint8, scale: 1 }
         entity_category: diagnostic
         update_interval: 10s
+      - key: relay_raw
+        mode: "22"
+        pid: "E004"
+        pre_commands: ["ATSH744", "ATFCSH744", "ATFCSM1"]
+        decode: { offset: 4, length: 1, type: uint8, scale: 1 }
+        entity_category: diagnostic
+        update_interval: 5s
