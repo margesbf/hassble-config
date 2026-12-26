@@ -35,6 +35,46 @@ devices:
         accuracy_decimals: 1
         icon: mdi:battery
         update_interval: 30s
+      - key: speed
+        mode: "22"
+        pid: "0101"
+        decode: { offset: 53, length: 2, type: int16, scale: 0.003521 }
+        unit: "km/h"
+        device_class: speed
+        state_class: measurement
+        accuracy_decimals: 0
+        icon: mdi:speedometer
+        update_interval: 5s
+      - key: pack_current
+        mode: "22"
+        pid: "0101"
+        decode: { offset: 10, length: 2, type: int16, scale: 0.1 }
+        unit: "A"
+        device_class: current
+        state_class: measurement
+        accuracy_decimals: 1
+        entity_category: diagnostic
+        update_interval: 10s
+      - key: pack_voltage
+        mode: "22"
+        pid: "0101"
+        decode: { offset: 12, length: 2, type: uint16, scale: 0.1 }
+        unit: "V"
+        device_class: voltage
+        state_class: measurement
+        accuracy_decimals: 1
+        entity_category: diagnostic
+        update_interval: 10s
+      - key: aux_voltage
+        mode: "22"
+        pid: "0101"
+        decode: { offset: 29, length: 1, type: uint8, scale: 0.1 }
+        unit: "V"
+        device_class: voltage
+        state_class: measurement
+        accuracy_decimals: 1
+        icon: mdi:car-battery
+        update_interval: 30s
       - key: odometer
         mode: "22"
         pid: "B002"
@@ -55,4 +95,48 @@ devices:
         state_class: measurement
         accuracy_decimals: 2
         entity_category: diagnostic
+        update_interval: 60s
+      - key: tire_fl
+        mode: "22"
+        pid: "C00B"
+        pre_commands: ["ATSH7A0", "ATFCSH7A0", "ATFCSM1"]
+        decode: { offset: 4, length: 1, type: uint8, scale: 1.3885 }
+        unit: "kPa"
+        device_class: pressure
+        state_class: measurement
+        accuracy_decimals: 0
+        icon: mdi:car-tire-alert
+        update_interval: 60s
+      - key: tire_fr
+        mode: "22"
+        pid: "C00B"
+        pre_commands: ["ATSH7A0", "ATFCSH7A0", "ATFCSM1"]
+        decode: { offset: 9, length: 1, type: uint8, scale: 1.3885 }
+        unit: "kPa"
+        device_class: pressure
+        state_class: measurement
+        accuracy_decimals: 0
+        icon: mdi:car-tire-alert
+        update_interval: 60s
+      - key: tire_rl
+        mode: "22"
+        pid: "C00B"
+        pre_commands: ["ATSH7A0", "ATFCSH7A0", "ATFCSM1"]
+        decode: { offset: 14, length: 1, type: uint8, scale: 1.3885 }
+        unit: "kPa"
+        device_class: pressure
+        state_class: measurement
+        accuracy_decimals: 0
+        icon: mdi:car-tire-alert
+        update_interval: 60s
+      - key: tire_rr
+        mode: "22"
+        pid: "C00B"
+        pre_commands: ["ATSH7A0", "ATFCSH7A0", "ATFCSM1"]
+        decode: { offset: 19, length: 1, type: uint8, scale: 1.3885 }
+        unit: "kPa"
+        device_class: pressure
+        state_class: measurement
+        accuracy_decimals: 0
+        icon: mdi:car-tire-alert
         update_interval: 60s
