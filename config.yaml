@@ -169,3 +169,51 @@ devices:
         decode: { offset: 16, length: 1, type: uint8, scale: 1 }
         entity_category: diagnostic
         update_interval: 5s
+      - key: bms_b17
+        mode: "22"
+        pid: "0101"
+        decode: { offset: 17, length: 1, type: uint8, scale: 1 }
+        entity_category: diagnostic
+        update_interval: 10s
+      - key: bms_b18
+        mode: "22"
+        pid: "0101"
+        decode: { offset: 18, length: 1, type: uint8, scale: 1 }
+        entity_category: diagnostic
+        update_interval: 10s
+      - key: bms_b19
+        mode: "22"
+        pid: "0101"
+        decode: { offset: 19, length: 1, type: uint8, scale: 1 }
+        entity_category: diagnostic
+        update_interval: 10s
+      - key: bms_b20
+        mode: "22"
+        pid: "0101"
+        decode: { offset: 20, length: 1, type: uint8, scale: 1 }
+        entity_category: diagnostic
+        update_interval: 10s
+      - key: bms_b21
+        mode: "22"
+        pid: "0101"
+        decode: { offset: 21, length: 1, type: uint8, scale: 1 }
+        entity_category: diagnostic
+        update_interval: 10s
+      - key: bms_b22
+        mode: "22"
+        pid: "0101"
+        decode: { offset: 22, length: 1, type: uint8, scale: 1 }
+        entity_category: diagnostic
+        update_interval: 10s
+      - key: bms_b23
+        mode: "22"
+        pid: "0101"
+        decode: { offset: 23, length: 1, type: uint8, scale: 1 }
+        entity_category: diagnostic
+        update_interval: 10s
+      - key: bms_b24
+        mode: "22"
+        pid: "0101"
+        decode: { offset: 24, length: 1, type: uint8, scale: 1 }
+        entity_category: diagnostic
+        update_interval: 10s
