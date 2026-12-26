@@ -151,3 +151,10 @@ devices:
         accuracy_decimals: 1
         icon: mdi:battery-heart-variant
         update_interval: 30s
+      - key: gear_raw
+        mode: "21"
+        pid: "01"
+        pre_commands: ["ATSH7E2", "ATFCSH7E2", "ATFCSM1"]
+        decode: { offset: 5, length: 1, type: uint8, scale: 1 }
+        entity_category: diagnostic
+        update_interval: 5s
