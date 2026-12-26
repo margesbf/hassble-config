@@ -176,3 +176,115 @@ devices:
         decode: { offset: 4, length: 1, type: uint8, scale: 1 }
         entity_category: diagnostic
         update_interval: 5s
+      - key: hv_soh
+        mode: "22"
+        pid: "0105"
+        pre_commands: ["ATSH7E4", "ATFCSH7E4", "ATFCSM1"]
+        decode: { offset: 25, length: 2, type: uint16, scale: 0.1 }
+        unit: "%"
+        update_interval: 60s
+      - key: aux_soc37
+        mode: "22"
+        pid: "E004"
+        pre_commands: ["ATSH7E0", "ATFCSH7E0", "ATFCSM1"]
+        decode: { offset: 37, length: 1, type: uint8, scale: 1 }
+        entity_category: diagnostic
+        update_interval: 10s
+      - key: aux_soh38
+        mode: "22"
+        pid: "E004"
+        pre_commands: ["ATSH7E0", "ATFCSH7E0", "ATFCSM1"]
+        decode: { offset: 38, length: 1, type: uint8, scale: 1 }
+        entity_category: diagnostic
+        update_interval: 10s
+      - key: aux_soc40
+        mode: "22"
+        pid: "E004"
+        pre_commands: ["ATSH7E0", "ATFCSH7E0", "ATFCSM1"]
+        decode: { offset: 40, length: 1, type: uint8, scale: 1 }
+        entity_category: diagnostic
+        update_interval: 10s
+      - key: aux_soh41
+        mode: "22"
+        pid: "E004"
+        pre_commands: ["ATSH7E0", "ATFCSH7E0", "ATFCSM1"]
+        decode: { offset: 41, length: 1, type: uint8, scale: 1 }
+        entity_category: diagnostic
+        update_interval: 10s
+      - key: aux_voltage_iccu
+        mode: "22"
+        pid: "E001"
+        pre_commands: ["ATSH744", "ATFCSH744", "ATFCSM1"]
+        decode: { offset: 8, length: 2, type: uint16, scale: 0.01 }
+        unit: "V"
+        update_interval: 10s
+      - key: charge_state_raw
+        mode: "22"
+        pid: "E001"
+        pre_commands: ["ATSH744", "ATFCSH744", "ATFCSM1"]
+        decode: { offset: 14, length: 1, type: uint8, scale: 1 }
+        entity_category: diagnostic
+        update_interval: 10s
+      - key: obc_dc_voltage
+        mode: "22"
+        pid: "E001"
+        pre_commands: ["ATSH744", "ATFCSH744", "ATFCSM1"]
+        decode: { offset: 16, length: 2, type: uint16, scale: 0.1 }
+        unit: "V"
+        update_interval: 10s
+      - key: obc_dc_current
+        mode: "22"
+        pid: "E001"
+        pre_commands: ["ATSH744", "ATFCSH744", "ATFCSM1"]
+        decode: { offset: 18, length: 2, type: uint16, scale: 0.1 }
+        unit: "A"
+        update_interval: 10s
+      - key: obc_ac_current
+        mode: "22"
+        pid: "E001"
+        pre_commands: ["ATSH744", "ATFCSH744", "ATFCSM1"]
+        decode: { offset: 20, length: 2, type: uint16, scale: 0.1 }
+        unit: "A"
+        update_interval: 10s
+      - key: obc_ac_voltage
+        mode: "22"
+        pid: "E001"
+        pre_commands: ["ATSH744", "ATFCSH744", "ATFCSM1"]
+        decode: { offset: 22, length: 1, type: uint8, scale: 1 }
+        unit: "V"
+        update_interval: 10s
+      - key: v2l_dc_current
+        mode: "22"
+        pid: "E001"
+        pre_commands: ["ATSH744", "ATFCSH744", "ATFCSM1"]
+        decode: { offset: 23, length: 1, type: uint8, scale: 1 }
+        unit: "A"
+        update_interval: 10s
+      - key: v2l_ac_current
+        mode: "22"
+        pid: "E001"
+        pre_commands: ["ATSH744", "ATFCSH744", "ATFCSM1"]
+        decode: { offset: 24, length: 1, type: uint8, scale: 1 }
+        unit: "A"
+        update_interval: 10s
+      - key: dc_inlet_temp1
+        mode: "22"
+        pid: "E004"
+        pre_commands: ["ATSH744", "ATFCSH744", "ATFCSM1"]
+        formula: "f-50"
+        unit: "°C"
+        update_interval: 30s
+      - key: dc_inlet_temp2
+        mode: "22"
+        pid: "E004"
+        pre_commands: ["ATSH744", "ATFCSH744", "ATFCSM1"]
+        formula: "g-50"
+        unit: "°C"
+        update_interval: 30s
+      - key: ac_inlet_temp1
+        mode: "22"
+        pid: "E004"
+        pre_commands: ["ATSH744", "ATFCSH744", "ATFCSM1"]
+        formula: "h-50"
+        unit: "°C"
+        update_interval: 30s
