@@ -151,10 +151,21 @@ devices:
         accuracy_decimals: 1
         icon: mdi:battery-heart-variant
         update_interval: 30s
-      - key: relay_raw
+      - key: bms_b14
         mode: "22"
-        pid: "E004"
-        pre_commands: ["ATSH744", "ATFCSH744", "ATFCSM1"]
-        decode: { offset: 4, length: 1, type: uint8, scale: 1 }
+        pid: "0101"
+        decode: { offset: 14, length: 1, type: uint8, scale: 1 }
+        entity_category: diagnostic
+        update_interval: 5s
+      - key: bms_b15
+        mode: "22"
+        pid: "0101"
+        decode: { offset: 15, length: 1, type: uint8, scale: 1 }
+        entity_category: diagnostic
+        update_interval: 5s
+      - key: bms_b16
+        mode: "22"
+        pid: "0101"
+        decode: { offset: 16, length: 1, type: uint8, scale: 1 }
         entity_category: diagnostic
         update_interval: 5s
