@@ -140,17 +140,6 @@ devices:
         accuracy_decimals: 0
         icon: mdi:car-tire-alert
         update_interval: 60s
-      - key: speed_cluster
-        mode: "22"
-        pid: "0100"
-        pre_commands: ["ATSH7B3", "ATFCSH7B3", "ATFCSM1"]
-        decode: { offset: 29, length: 1, type: uint8, scale: 0.2778 }
-        unit: "km/h"
-        device_class: speed
-        state_class: measurement
-        accuracy_decimals: 0
-        icon: mdi:speedometer
-        update_interval: 5s
       - key: battery_display
         mode: "22"
         pid: "0105"
