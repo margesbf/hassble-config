@@ -3,7 +3,7 @@ version: 1
 defaults:
   publish:
     on_change_only: true
-    min_interval: 5s
+    min_interval: 1s
     heartbeat: 5m
 
 devices:
@@ -44,7 +44,7 @@ devices:
         state_class: measurement
         accuracy_decimals: 0
         icon: mdi:speedometer
-        update_interval: 5s
+        update_interval: 2s
       - key: pack_current
         mode: "22"
         pid: "0101"
@@ -54,7 +54,7 @@ devices:
         state_class: measurement
         accuracy_decimals: 1
         entity_category: diagnostic
-        update_interval: 10s
+        update_interval: 2s
       - key: pack_voltage
         mode: "22"
         pid: "0101"
@@ -64,7 +64,7 @@ devices:
         state_class: measurement
         accuracy_decimals: 1
         entity_category: diagnostic
-        update_interval: 10s
+        update_interval: 2s
       - key: aux_voltage
         mode: "22"
         pid: "0101"
