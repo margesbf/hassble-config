@@ -186,28 +186,28 @@ devices:
       - key: aux_soc37
         mode: "22"
         pid: "E004"
-        pre_commands: ["ATSH7E0", "ATFCSH7E0", "ATFCSM1"]
+        pre_commands: ["ATSH744", "ATFCSH744", "ATFCSM1"]
         decode: { offset: 37, length: 1, type: uint8, scale: 1 }
         entity_category: diagnostic
         update_interval: 10s
       - key: aux_soh38
         mode: "22"
         pid: "E004"
-        pre_commands: ["ATSH7E0", "ATFCSH7E0", "ATFCSM1"]
+        pre_commands: ["ATSH744", "ATFCSH744", "ATFCSM1"]
         decode: { offset: 38, length: 1, type: uint8, scale: 1 }
         entity_category: diagnostic
         update_interval: 10s
       - key: aux_soc40
         mode: "22"
         pid: "E004"
-        pre_commands: ["ATSH7E0", "ATFCSH7E0", "ATFCSM1"]
+        pre_commands: ["ATSH744", "ATFCSH744", "ATFCSM1"]
         decode: { offset: 40, length: 1, type: uint8, scale: 1 }
         entity_category: diagnostic
         update_interval: 10s
       - key: aux_soh41
         mode: "22"
         pid: "E004"
-        pre_commands: ["ATSH7E0", "ATFCSH7E0", "ATFCSM1"]
+        pre_commands: ["ATSH744", "ATFCSH744", "ATFCSM1"]
         decode: { offset: 41, length: 1, type: uint8, scale: 1 }
         entity_category: diagnostic
         update_interval: 10s
